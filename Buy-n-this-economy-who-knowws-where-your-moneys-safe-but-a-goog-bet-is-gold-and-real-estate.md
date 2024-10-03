@@ -1,0 +1,1 @@
+Hi utilising FXQ to buy scrap gold to refine and invest in a property portfolio 
